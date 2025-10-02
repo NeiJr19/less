@@ -1,0 +1,46 @@
+/*
+ * products.less
+ *
+ * Define a estrutura e estilo da lista de produtos. Aproveita mixins para
+ * construir o grid e utiliza variáveis para cores e espaçamento.
+ */
+
+@import "variables.less";
+@import "mixins.less";
+
+.products {
+  margin-top: 40px;
+  // Cria um grid com 3 colunas e gaps conforme o design original
+  .grid-columns(3, 1%, 4%);
+  width: 100%;
+
+  .product-item {
+    img {
+      width: 100%;
+      border-radius: 16px;
+    }
+
+    h4 {
+      // Mantido em branco para herdar estilos padrão
+    }
+
+    p {
+      // Mantido em branco para herdar estilos padrão
+    }
+
+    .product-button {
+      display: block;
+      background-color: @primary-color;
+      color: #fff;
+      text-align: center;
+      padding: 8px 0;
+      border-radius: 8px;
+      margin-top: 8px;
+      text-decoration: none;
+
+      &:hover {
+        background-color: @primary-hover;
+      }
+    }
+  }
+}

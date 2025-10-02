@@ -1,0 +1,46 @@
+/*
+ * layout.less
+ *
+ * Responsável por estruturar o layout principal da página, incluindo
+ * cabeçalho, navegação e elementos de contêiner. O uso de aninhamento
+ * torna o CSS mais legível e mantém a hierarquia dos elementos.
+ */
+
+@import "variables.less";
+@import "mixins.less";
+
+.container {
+  max-width: @container-max-width;
+  width: 100%;
+  margin: 0 auto;
+}
+
+header {
+  background-color: @header-bg;
+  position: sticky;
+  top: 0;
+  left: 0;
+
+  .container {
+    .flex-space-between();
+    padding: 16px 0;
+  }
+
+  .menu {
+    display: flex;
+
+    li {
+      font-weight: bold;
+      margin-left: 24px;
+
+      a {
+        color: #fff;
+        text-decoration: none;
+      }
+    }
+  }
+}
+
+section {
+  padding: 56px 0;
+}

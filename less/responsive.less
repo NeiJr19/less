@@ -1,0 +1,33 @@
+/*
+ * responsive.less
+ *
+ * Ajusta o layout para diferentes tamanhos de tela utilizando
+ * variáveis e mapas de breakpoints. As regras responsivas são
+ * mantidas separadas para clareza.
+ */
+
+@import "variables.less";
+
+@tablet: extract(@breakpoints, tablet);
+@mobile: extract(@breakpoints, mobile);
+
+@media screen and (max-width: @tablet) {
+  .container {
+    max-width: 80%;
+  }
+
+  .products {
+    grid-template-columns: repeat(2, 48.5%);
+    column-gap: 3%;
+  }
+}
+
+@media screen and (max-width: @mobile) {
+  .products {
+    display: block;
+
+    .product-item {
+      margin-bottom: 32px;
+    }
+  }
+}

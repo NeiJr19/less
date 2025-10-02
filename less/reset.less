@@ -1,0 +1,24 @@
+/*
+ * reset.less
+ *
+ * Define estilos globais e resets básicos. O uso de
+ * variáveis permite alterar facilmente as configurações
+ * de fonte e cor de fundo em um único local.
+ */
+
+@import "variables.less";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: @font-main;
+}
+
+li {
+  list-style: none;
+}
+
+body {
+  background-color: @background-color;
+}

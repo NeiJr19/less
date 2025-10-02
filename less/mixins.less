@@ -1,0 +1,21 @@
+/*
+ * mixins.less
+ *
+ * Contém mixins reutilizáveis que encapsulam regras CSS comuns.
+ * Mixins tornam o código mais enxuto e evitam repetição.
+ */
+
+// Centraliza itens em um flex container e distribui espaço entre eles
+.flex-space-between() {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+// Gera um grid com N colunas e espaçamentos configuráveis
+.grid-columns(@columns, @gap-col, @gap-row) {
+  display: grid;
+  grid-template-columns: repeat(@columns, 1fr);
+  column-gap: @gap-col;
+  row-gap: @gap-row;
+}
